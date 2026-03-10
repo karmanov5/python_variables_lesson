@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Переменные и оператор присваивания в Python - 8 класс</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero">
+    <div class="container">
+        <h1>Информатика 8 класс</h1>
+        <h2>Тема: Переменные. Оператор присваивания в Python</h2>
+    </div>
+</header>
+
+<main class="container">
+    <section class="theory">
+        <h3>Что такое переменная?</h3>
+        <p>Представь себе <strong>переменную</strong> как коробочку, в которую можно положить какую-то вещь (данные), чтобы потом её использовать. У каждой «коробочки» есть своё уникальное имя (название переменной).</p>
+        <p>Когда мы программируем мы часто используем числа и тексты. Чтобы их запомнить, программа использует переменные.</p>
+
+        <div class="notebook-box">
+            <h4>✍️ Записать в тетрадь:</h4>
+            <ul class="notebook-list">
+                <li><strong>Переменная</strong> — это именованная область памяти компьютера, куда мы можем сохранять какие-либо значения (числа, текст и т.д.).</li>
+                <li><strong>Имя переменной:</strong> может состоять из латинских букв <code>(a-z, A-Z)</code>, цифр <code>(0-9)</code> и знака подчеркивания <code>_</code>.</li>
+                <li>Имя не может начинаться с цифры! И нельзя использовать пробелы.</li>
+                <li>Примеры правильных имен: <code>my_age</code>, <code>score1</code>, <code>x</code>.</li>
+                <li>Примеры неправильных имен: <code>1player</code>, <code>моя_переменная</code>, <code>my name</code>.</li>
+            </ul>
+        </div>
+
+        <h3>Оператор присваивания (=)</h3>
+        <p>Для того чтобы положить что-то в нашу "коробочку", мы используем знак равенства <code>=</code>.</p>
+        <p>В математике <code>=</code> означает равенство, но в программировании <code>=</code> означает <strong>"присвоить"</strong> (положить в). Он берет то, что стоит <strong>справа</strong>, и кладет в переменную, которая указана <strong>слева</strong>.</p>
+        
+        <div class="code-block">
+            <span class="comment"># Переменной a присваиваем число 5</span>
+            <br>
+            <span class="keyword">a</span> <span class="operator">=</span> <span class="number">5</span>
+            <br><br>
+            <span class="comment"># Переменной name присваиваем текст "Иван"</span>
+            <br>
+            <span class="keyword">name</span> <span class="operator">=</span> <span class="string">"Иван"</span>
+            <br><br>
+            <span class="comment"># Переменной b присваиваем значение переменной a (то есть 5)</span>
+            <br>
+            <span class="keyword">b</span> <span class="operator">=</span> <span class="keyword">a</span>
+        </div>
+
+        <div class="notebook-box">
+            <h4>✍️ Записать в тетрадь:</h4>
+            <p><strong>Оператор присваивания <code>=</code></strong> записывает значение правой части в переменную, указанную в левой части.</p>
+            <p><strong>Формат:</strong> <code>ИМЯ_ПЕРЕМЕННОЙ = ЗНАЧЕНИЕ</code></p>
+        </div>
+    </section>
+
+    <!-- Form & Test Launch -->
+    <section id="test-registration" class="test-registration-box">
+        <h3>Проверка знаний</h3>
+        <p>Ознакомился с теорией? Время проверить себя!</p>
+        <form id="student-form" onsubmit="startTest(event)">
+            <div class="input-group">
+                <label for="lastName">Фамилия:</label>
+                <input type="text" id="lastName" required placeholder="Иванов">
+            </div>
+            <div class="input-group">
+                <label for="firstName">Имя:</label>
+                <input type="text" id="firstName" required placeholder="Иван">
+            </div>
+            <button type="submit" class="btn primary-btn">Пройти тест</button>
+        </form>
+    </section>
+
+    <!-- Test UI (Hidden by default) -->
+    <section id="test-container" class="test-container hidden">
+        <h3 id="question-header">Вопрос 1 из 5</h3>
+        <p id="question-text" class="question-text"></p>
+        <div id="answers-container" class="answers-container">
+            <!-- Buttons are injected via JS -->
+        </div>
+    </section>
+
+    <!-- Results UI (Hidden by default) -->
+    <section id="result-container" class="result-container hidden">
+        <h3>Результаты теста 🎉</h3>
+        <p class="student-name-display" id="display-name"></p>
+        <div class="stats-box">
+            <p>Правильных ответов: <strong id="correct-count"></strong> из 5</p>
+            <p>Итоговая оценка: <span id="final-grade" class="grade-badge"></span></p>
+        </div>
+        <div id="status-bar" class="status-bar">
+            <span>Отправка результатов на сервер...</span>
+            <div class="spinner"></div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Информатика 8 класс</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
